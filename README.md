@@ -1,7 +1,7 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
-
+    
 To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS
@@ -12,37 +12,20 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+1. Open Autodesk AutoCAD and first draw the rectangle.
+2. Set the drawing units to millimetres using the UNITS command.
+3. Draw the given 2D sketches using commands like LINE, CIRCLE, RECTANGLE and ARC.
+4. Use tangent to merge circles.
+5. Modify the drawing and apply dimensions using TRIM, OFFSET, MIRROR and DIM.
+6. Save the completed drawing in .DWG format and export it as a PDF if required.
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+<img width="1121" height="775" alt="Screenshot 2026-11-30 175221" src="https://github.com/user-attachments/assets/cdcf38a7-5e24-4b33-a12b-38017a9a9bc5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
-
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="590" height="707" alt="Screenshot 2026-11-30 175559" src="https://github.com/user-attachments/assets/d6a66fd8-0ae1-4192-a4f7-14c3b6440a5f" />
 
+<img width="1098" height="763" alt="Screenshot 2026-11-30 180330" src="https://github.com/user-attachments/assets/9b1e80c8-6cd4-4110-9f5b-41c05c1fef61" />
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
