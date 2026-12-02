@@ -12,8 +12,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
-1. Open Autodesk AutoCAD and first draw the rectangle.
-2. Set the drawing units to millimetres using the UNITS command.
+1. Open Autodesk Fusion 360 and first draw the rectangle.
+2. Set the drawing units to millimetres using the command.
 3. Draw the given 2D sketches using commands like LINE, CIRCLE, RECTANGLE and ARC.
 4. Use tangent to merge circles.
 5. Modify the drawing and apply dimensions using TRIM, OFFSET, MIRROR and DIM.
